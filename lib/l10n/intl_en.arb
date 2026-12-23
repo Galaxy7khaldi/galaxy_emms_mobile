@@ -1,0 +1,19 @@
+{
+  "@@locale": "en",
+  "onBoardingTitle1": "Manage Your Assets",
+  "onBoardingTitle2": "Stay Ahead of Maintenance",
+  "onBoardingTitle3": "Track Every Work Order",
+  "onBoardingSubtitle1": "Keep track of your equipment, details, and status all in one place.",
+  "onBoardingSubtitle2": "Schedule preventive maintenance and never miss an upcoming service.",
+  "onBoardingSubtitle3": "Assign maintenance tasks to technicians and follow progress until completion.",
+  "next": "Next",
+  "getStarted": "Get Started",
+  "skip": "Skip",
+  "welcomeBack": "Welcome Back",
+  "loginSubtitle": "Ready to get started? Log in now!",
+  "username": "Username",
+  "enterUsername": "Enter Username",
+  "password": "Password",
+  "enterPassword": "Enter Password",
+  "login": "Login"
+}

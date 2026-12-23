@@ -1,0 +1,19 @@
+{
+  "@@locale": "ar",
+  "onBoardingTitle1": "إدارة أصولك",
+  "onBoardingTitle2": "استباق أعمال الصيانة",
+  "onBoardingTitle3": "تتبّع جميع أوامر العمل",
+  "onBoardingSubtitle1": "تتبّع معداتك وتفاصيلها وحالتها في مكان واحد.",
+  "onBoardingSubtitle2": "جدوِل عمليات الصيانة الوقائية واضمن عدم تفويت أي خدمة قادمة.",
+  "onBoardingSubtitle3": "أسند مهام الصيانة إلى الفنيين وتابع سير العمل حتى الإنجاز.",
+  "next": "التالي",
+  "getStarted": "ابدأ",
+  "skip": "تخطي",
+  "welcomeBack": "مرحبًا بعودتك",
+  "loginSubtitle": "جاهز للبدء؟ سجّل الدخول الآن",
+  "username": "اسم المستخدم",
+  "enterUsername": "أدخل اسم المستخدم",
+  "password": "كلمة المرور",
+  "enterPassword": "أدخل كلمة المرور",
+  "login": "تسجيل الدخول"
+}
